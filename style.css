@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -------- HERO -------- */
+.bloc{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 5%;
+}
+
+.bloc video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    object-fit: cover;
+    margin-top: 80px;
+}
+
+.bloc h1{
+    color: orange;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: clamp(32px, 6vw, 60px);
+    margin-bottom: 220px;
+    margin-left: -30px;
+}
+
+
+
+/* -------- SECTION HOLD -------- */
+.hold{
+    width: 100%;
+    min-height: 350px;
+    background-color: rgb(22, 3, 58);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.hold img{
+    width: 250px;
+    max-width: 90%;
+}
+
+
+.hold h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    line-height: 1.4;
+    font-size: clamp(20px, 4vw, 32px);
+    text-align: left;
+}
+
+/* -------- COLORS SECTION -------- */
+.dev{
+    min-height: 500px;
+    width: 100%;
+    background-image: linear-gradient(rgb(22, 3, 58) 20%, rgb(68, 74, 185));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 0;
+}
+
+.dev img{
+    width: 180px;
+    max-width: 90%;
+}
+
+/* -------- LAST SECTION -------- */
+.face{
+    min-height: 600px;
+    width: 100%;
+     background-image: linear-gradient(  rgb(68, 74, 185), rgb(22, 3, 58));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+}
+
+.face img{
+    width: 500px;
+    max-width: 90%;
+    padding-top: 100px;
+ 
+}
+
+.yout{
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    padding-left: 50px;
+    padding-bottom: 100px;
+}
+
+/* -------- MOBILE -------- */
+@media (max-width: 768px){
+
+    .bloc{
+        align-items: center;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .hold h2{
+        text-align: center;
+    }
+}
+
+
+
+
+
